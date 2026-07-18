@@ -22,7 +22,7 @@
     - Monitor: SANC OM32UPro 32''(4K@240Hz HDR400 True Black)
   
 - Headphones:
-  - [SteelSeries Arctis Nova 7 Wireless](https://cn.steelseries.com/gaming-headsets/arctis-nova-7)
+  - [Apple Airpods Max](https://www.apple.com/airpods-max/) (2nd-generation)
   - [Apple Airpods Pro](https://www.apple.com/airpods-pro/) with USB-C charging case (3rd-generation)
 
 - Consoles:
