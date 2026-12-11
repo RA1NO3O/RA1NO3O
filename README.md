@@ -1,12 +1,7 @@
-### こんにちは 👋![](https://komarev.com/ghpvc/?username=RA1NO3O&color=blue&style=flat-square)
+### Hello👋 ![](https://komarev.com/ghpvc/?username=RA1NO3O&color=blue&style=flat-square)
 
-日本語勉强中、ネット/Webサイト管理者、PCメイテナ、Tech製品好き、RPG/Rougelike/FPS/音ゲーマー、ゲーム＞現実
+I'm a frontend / AI full-stack engineer. Flutter is my main stack. I like hardware, and I'm into ARPGs, roguelikes, FPS, and rhythm games. Games > reality.
 
-よろしくお願いします。
-
-## Stats
-![RA1NO3O's github stats](https://github-readme-stats.vercel.app/api?username=RA1NO3O&show_icons=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=RA1NO3O&show_icons=true&layout=compact)
 ```dart
 class RA1NO3O extends AppDeveloper{
   final int age;
